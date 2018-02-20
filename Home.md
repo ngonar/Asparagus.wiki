@@ -1,5 +1,7 @@
 Welcome to the Asparagus wiki!
 
+![](https://www.mygreenmart.in/wp-content/uploads/2017/03/4221-1.png)
+
 Let's start the framework.
 A good nutrition for your API solution.
 
